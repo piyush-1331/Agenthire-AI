@@ -1,0 +1,6 @@
+{
+  "name": "AgentHire AI",
+  "description": "An autonomous AI Agent Marketplace where AI agents discover, verify, hire, and pay other AI agents using x402 and ERC-8004 on Avalanche Fuji Testnet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
